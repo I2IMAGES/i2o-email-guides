@@ -32,98 +32,191 @@
 </script>
 <style>
   :root{
-    --blue-500:#3B82F6; --blue-600:#2563EB; --blue-700:#1D4ED8;
+    --blue-400:#60A5FA; --blue-500:#3B82F6; --blue-600:#2563EB; --blue-700:#1D4ED8;
     --indigo-600:#6366F1; --indigo-700:#4F46E5;
     --slate-50:#F8FAFC; --slate-100:#F1F5F9; --slate-200:#E2E8F0; --slate-300:#CBD5E1;
-    --slate-500:#64748B; --slate-600:#475569; --slate-700:#334155; --slate-800:#1E293B; --slate-900:#0F172A;
+    --slate-400:#94A3B8; --slate-500:#64748B; --slate-600:#475569; --slate-700:#334155; --slate-800:#1E293B; --slate-900:#0F172A;
+    --emerald-500:#10B981;
     --grad-brand:linear-gradient(135deg,var(--blue-500),var(--indigo-600));
-    --radius:14px; --shadow:0 1px 3px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);
+    --radius:16px; --shadow:0 1px 3px rgba(15,23,42,.06),0 10px 30px rgba(15,23,42,.08);
+    --shadow-lg:0 20px 50px rgba(37,99,235,.18);
   }
   *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
   body{
     margin:0; color:var(--slate-700); font-size:17px; line-height:1.6;
     font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
-    background:radial-gradient(1200px 500px at 50% -200px,rgba(99,102,241,.10),transparent 60%),var(--slate-50);
+    background:var(--slate-50);
   }
-  .wrap{max-width:840px; margin:0 auto; padding:0 20px}
-  a{color:var(--blue-700); text-decoration:none} a:hover{text-decoration:underline}
-  header.hero{background:var(--grad-brand); color:#fff; padding:60px 0 52px}
-  .eyebrow{display:inline-block; font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:rgba(255,255,255,.85); margin:0 0 14px}
-  header.hero h1{font-family:"Playfair Display",Georgia,serif; font-size:38px; line-height:1.1; margin:0 0 14px; font-weight:800; letter-spacing:-.01em}
-  header.hero p{font-size:19px; margin:0; color:rgba(255,255,255,.94); max-width:620px}
-  .cards{display:grid; grid-template-columns:1fr 1fr; gap:18px; margin:-30px 0 34px}
+  .wrap{max-width:960px; margin:0 auto; padding:0 22px}
+  a{color:var(--blue-700); text-decoration:none}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative; color:#fff; overflow:hidden; background:var(--grad-brand)}
+  .hero::after{ /* soft glow, adds depth */
+    content:""; position:absolute; inset:0;
+    background:radial-gradient(900px 380px at 78% -10%,rgba(255,255,255,.18),transparent 60%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative; z-index:1; padding-top:70px; padding-bottom:62px}
+  .eyebrow{display:inline-block; font-size:13px; letter-spacing:.14em; text-transform:uppercase; font-weight:700; color:rgba(255,255,255,.9); margin:0 0 16px}
+  .hero h1{font-family:"Playfair Display",Georgia,serif; font-size:44px; line-height:1.08; margin:0 0 16px; font-weight:800; letter-spacing:-.015em; max-width:14ch}
+  .hero .sub{font-size:20px; margin:0 0 28px; color:rgba(255,255,255,.95); max-width:56ch}
+  .btns{display:flex; flex-wrap:wrap; gap:12px; align-items:center}
+  .btn{display:inline-block; font-weight:700; border-radius:11px; padding:13px 22px; font-size:16px; transition:transform .15s ease, box-shadow .15s ease}
+  .btn-primary{background:#fff; color:var(--blue-700); box-shadow:0 8px 22px rgba(2,6,23,.18)}
+  .btn-primary:hover{transform:translateY(-2px); text-decoration:none}
+  .btn-ghost{color:#fff; border:1.5px solid rgba(255,255,255,.55)}
+  .btn-ghost:hover{background:rgba(255,255,255,.12); text-decoration:none}
+
+  /* ---------- Feature (Start here) — single clean overlap, like the guide pages ---------- */
+  .feature{
+    background:#fff; border:1px solid var(--slate-200); border-radius:var(--radius);
+    box-shadow:var(--shadow-lg); margin:28px 0 26px; padding:30px 30px;
+    display:grid; grid-template-columns:56px 1fr auto; gap:22px; align-items:center;
+  }
+  .feature .ic{width:56px; height:56px; border-radius:14px; background:var(--grad-brand); display:flex; align-items:center; justify-content:center}
+  .feature .ic svg{width:30px; height:30px; stroke:#fff}
+  .badge{display:inline-block; font-size:11px; font-weight:800; letter-spacing:.08em; text-transform:uppercase; color:#fff; background:var(--grad-brand); padding:4px 11px; border-radius:999px; margin:0 0 10px}
+  .feature h2{font-family:"Playfair Display",Georgia,serif; font-size:24px; color:var(--slate-900); margin:0 0 6px; font-weight:800}
+  .feature p{margin:0; color:var(--slate-600); font-size:15.5px; max-width:52ch}
+  .feature .go{white-space:nowrap; align-self:center}
+  .go-btn{display:inline-block; background:var(--grad-brand); color:#fff; font-weight:700; padding:12px 20px; border-radius:11px; font-size:15px; transition:transform .15s ease}
+  .go-btn:hover{transform:translateY(-2px); text-decoration:none}
+
+  /* ---------- Section heads ---------- */
+  .kicker{text-align:center; margin:52px 0 4px; font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:var(--blue-600)}
+  .sec-title{text-align:center; font-family:"Playfair Display",Georgia,serif; font-size:28px; color:var(--slate-900); margin:0 0 26px; font-weight:800}
+
+  /* ---------- Path cards ---------- */
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
   .card{
     background:#fff; border:1px solid var(--slate-200); border-radius:var(--radius); box-shadow:var(--shadow);
-    padding:22px 22px 20px; display:flex; flex-direction:column;
+    padding:24px 22px; display:flex; flex-direction:column; transition:transform .15s ease, box-shadow .15s ease;
   }
-  .badge{font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:#fff; background:var(--grad-brand); display:inline-block; padding:3px 10px; border-radius:999px; margin:0 0 12px; align-self:flex-start}
-  .card h2{font-family:"Playfair Display",Georgia,serif; font-size:20px; color:var(--slate-900); margin:0 0 8px; font-weight:800}
-  .card p{font-size:15px; color:var(--slate-600); margin:0 0 16px; flex:1}
-  .go{font-weight:700; color:var(--blue-700)}
-  .go::after{content:" →"}
-  .start{grid-column:1 / -1; background:linear-gradient(135deg,rgba(59,130,246,.08),rgba(99,102,241,.10)); border-color:var(--slate-200)}
-  .intro{margin:0 0 22px; color:var(--slate-600)}
-  .cta{background:var(--grad-brand); color:#fff; border-radius:var(--radius); padding:26px 26px; margin:8px 0 30px}
-  .cta h2{font-family:"Playfair Display",Georgia,serif; color:#fff; margin:0 0 8px; font-size:21px}
-  .cta p{color:rgba(255,255,255,.94); margin:0 0 6px} .cta a{color:#fff; text-decoration:underline}
-  footer{border-top:1px solid var(--slate-200); padding:26px 0 60px; color:var(--slate-500); font-size:14px}
-  @media (max-width:640px){ header.hero h1{font-size:29px} header.hero p{font-size:17px} .cards{grid-template-columns:1fr} body{font-size:16px} }
+  .card:hover{transform:translateY(-4px); box-shadow:var(--shadow-lg); text-decoration:none}
+  .card .ic{width:46px; height:46px; border-radius:12px; background:linear-gradient(135deg,rgba(59,130,246,.12),rgba(99,102,241,.16)); display:flex; align-items:center; justify-content:center; margin:0 0 14px}
+  .card .ic svg{width:24px; height:24px; stroke:var(--indigo-700)}
+  .card .step{font-size:12px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; color:var(--slate-400); margin:0 0 6px}
+  .card h3{font-family:"Playfair Display",Georgia,serif; font-size:19px; color:var(--slate-900); margin:0 0 8px; font-weight:800}
+  .card p{margin:0 0 16px; font-size:14.5px; color:var(--slate-600); flex:1}
+  .card .go{font-weight:700; color:var(--blue-700); font-size:15px}
+  .card .go::after{content:" →"}
+
+  /* ---------- Value strip ---------- */
+  .value{background:#fff; border:1px solid var(--slate-200); border-radius:var(--radius); box-shadow:var(--shadow); padding:30px 30px; margin-top:26px}
+  .value h2{font-family:"Playfair Display",Georgia,serif; font-size:22px; color:var(--slate-900); margin:0 0 18px; font-weight:800; text-align:center}
+  .vgrid{display:grid; grid-template-columns:1fr 1fr; gap:14px 26px}
+  .vitem{display:flex; gap:12px; align-items:flex-start; font-size:15.5px; color:var(--slate-700)}
+  .vitem .chk{flex:none; width:24px; height:24px; border-radius:7px; background:linear-gradient(135deg,#0f766e,var(--emerald-500)); display:flex; align-items:center; justify-content:center; margin-top:1px}
+  .vitem .chk svg{width:14px; height:14px; stroke:#fff}
+
+  /* ---------- CTA ---------- */
+  .cta{position:relative; overflow:hidden; background:var(--grad-brand); color:#fff; border-radius:var(--radius); padding:38px 34px; margin:40px 0 30px; text-align:center}
+  .cta::after{content:""; position:absolute; inset:0; background:radial-gradient(700px 300px at 20% 120%,rgba(255,255,255,.16),transparent 60%); pointer-events:none}
+  .cta h2{position:relative; z-index:1; font-family:"Playfair Display",Georgia,serif; color:#fff; margin:0 0 10px; font-size:26px}
+  .cta p{position:relative; z-index:1; color:rgba(255,255,255,.95); margin:0 0 18px; font-size:17px}
+  .cta .btn-primary{position:relative; z-index:1}
+
+  footer{border-top:1px solid var(--slate-200); padding:28px 0 60px; color:var(--slate-500); font-size:14px; text-align:center}
+  footer a{color:var(--blue-700)}
+  footer p{margin:0 0 6px}
+
+  @media (max-width:760px){
+    .hero h1{font-size:33px} .hero .sub{font-size:17px}
+    .feature{grid-template-columns:1fr; text-align:left; gap:14px; margin-top:24px}
+    .feature .go{align-self:start}
+    .cards{grid-template-columns:1fr}
+    .vgrid{grid-template-columns:1fr}
+    body{font-size:16px}
+  }
 </style>
 </head>
 <body>
 
+<!-- ================= HERO ================= -->
 <header class="hero">
-  <div class="wrap">
+  <div class="wrap hero-inner">
     <span class="eyebrow">Inward2Onward · Free Guides</span>
     <h1>Business email, done right — then made private</h1>
-    <p>Four plain-language guides that take you from "no business email" to "one working, secure address you can trust." No jargon, no upsell.</p>
+    <p class="sub">Four plain-language guides that take you from “no business email” to one working, secure address you can trust. No jargon. No upsell. Start where you are.</p>
+    <div class="btns">
+      <a class="btn btn-primary" href="business-email-setup-guide.html">Start with the setup guide →</a>
+      <a class="btn btn-ghost" href="#path">See all four guides</a>
+    </div>
   </div>
 </header>
 
 <div class="wrap">
-  <div class="cards">
 
-    <a class="card start" href="business-email-setup-guide.html">
+  <!-- ============ START HERE (feature) ============ -->
+  <a class="feature" href="business-email-setup-guide.html" aria-label="Read the full business email setup guide">
+    <span class="ic" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+    </span>
+    <div>
       <span class="badge">Start here</span>
       <h2>The full setup guide</h2>
       <p>Choose a provider, create your address, connect it on desktop and phone, secure it, and build a clean signature — the whole thing, in order, in one sitting.</p>
-      <span class="go">Read the guide</span>
-    </a>
+    </div>
+    <span class="go"><span class="go-btn">Read the guide →</span></span>
+  </a>
+
+  <!-- ============ THE PATH ============ -->
+  <p class="kicker" id="path">The rest of the set</p>
+  <h2 class="sec-title">Three companions to the main guide</h2>
+  <div class="cards">
 
     <a class="card" href="business-email-setup-checklist.html">
-      <span class="badge">Quick</span>
-      <h2>One-page checklist</h2>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></span>
+      <span class="step">Quick</span>
+      <h3>One-page checklist</h3>
       <p>The entire setup on a single printable page. Tick each box as you go.</p>
       <span class="go">Open the checklist</span>
     </a>
 
     <a class="card" href="business-email-faq.html">
-      <span class="badge">Answers</span>
-      <h2>Business email FAQ</h2>
-      <p>Short, straight answers to the questions people actually ask — cost, providers, privacy, spam, and more.</p>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M9.5 9a2.5 2.5 0 1 1 3 2.5c-.6.2-1 .8-1 1.5"/><path d="M12 16h.01"/></svg></span>
+      <span class="step">Answers</span>
+      <h3>Business email FAQ</h3>
+      <p>Short, straight answers to what people actually ask — cost, providers, privacy, spam.</p>
       <span class="go">Read the FAQ</span>
     </a>
 
     <a class="card" href="private-secure-communication-guide.html">
-      <span class="badge">Next level</span>
-      <h2>Private &amp; secure communication</h2>
-      <p>When "professional" isn't enough: what encryption really means, choosing a private provider, and stopping people from impersonating you.</p>
+      <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+      <span class="step">Next level</span>
+      <h3>Private &amp; secure</h3>
+      <p>When “professional” isn’t enough: what encryption really means and how to stop impersonation.</p>
       <span class="go">Read the guide</span>
     </a>
 
   </div>
 
+  <!-- ============ VALUE ============ -->
+  <div class="value">
+    <h2>What you'll walk away with</h2>
+    <div class="vgrid">
+      <div class="vitem"><span class="chk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>A business address on your own domain — not a free Gmail.</span></div>
+      <div class="vitem"><span class="chk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>It working on your computer and your phone — tested, not assumed.</span></div>
+      <div class="vitem"><span class="chk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>The security basics done: strong password, two-factor, recovery.</span></div>
+      <div class="vitem"><span class="chk" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg></span><span>A clear read on whether you need private, encrypted email — and how to get it.</span></div>
+    </div>
+  </div>
+
+  <!-- ============ CTA ============ -->
   <div class="cta">
     <h2>Want a hand with any of it?</h2>
     <p>Book a short call and we'll get your business email working — and as private as your work needs it to be.</p>
-    <p><a href="https://calendly.com/ej--33/ai-powered-communications">Book a call</a> · <a href="https://www.inward2onward.com">inward2onward.com</a></p>
+    <a class="btn btn-primary" href="https://calendly.com/ej--33/ai-powered-communications">Book a call →</a>
   </div>
 
   <footer>
     <p><strong>Inward2Onward LLC</strong> — Built Right: Accountable Throughout</p>
     <p>EJ Steele · <a href="tel:+16232728066">623.272.8066</a> · <a href="mailto:ai@inward2onward.com">ai@inward2onward.com</a></p>
     <p><a href="https://www.inward2onward.com">inward2onward.com</a> · <a href="https://www.linkedin.com/in/ejaysteele">LinkedIn</a> · <a href="https://calendly.com/ej--33/ai-powered-communications">Book a call</a></p>
-    <p style="font-size:13px; color:var(--slate-500)">Provider names, features, and prices are for reference only and change over time — confirm on each provider's official site. Educational, not a security guarantee.</p>
+    <p style="font-size:13px; color:var(--slate-400)">Provider names, features, and prices are for reference only and change over time — confirm on each provider's official site. Educational, not a security guarantee.</p>
+    <p style="font-size:13px; color:#94A3B8; margin-top:12px">© 2026 Inward2Onward LLC. All rights reserved.</p>
   </footer>
 </div>
 
