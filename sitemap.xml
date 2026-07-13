@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Assumes the site is served at https://guides.inward2onward.com/ .
+     If you use a different domain or path, update every <loc> below and the Sitemap line in robots.txt. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://guides.inward2onward.com/</loc>
+    <lastmod>2026-07-12</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://guides.inward2onward.com/business-email-setup-guide.html</loc>
+    <lastmod>2026-07-12</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://guides.inward2onward.com/business-email-setup-checklist.html</loc>
+    <lastmod>2026-07-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://guides.inward2onward.com/business-email-faq.html</loc>
+    <lastmod>2026-07-12</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://guides.inward2onward.com/private-secure-communication-guide.html</loc>
+    <lastmod>2026-07-12</lastmod>
+    <priority>0.8</priority>
+  </url>
+</urlset>

@@ -1,0 +1,10 @@
+# Cloudflare Pages headers — applied to every response.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+
+# Let crawlers and browsers cache the pages briefly; tune as you like.
+/*.html
+  Cache-Control: public, max-age=3600

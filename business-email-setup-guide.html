@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How to Set Up Business Email on Desktop &amp; Phone (Step-by-Step) | Inward2Onward</title>
+  <meta name="description" content="A plain, non-technical guide to choosing an email provider, creating a business address on your own domain, connecting it on desktop and phone, securing it, and building a clean signature. By Inward2Onward.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Inward2Onward">
+  <link rel="canonical" href="https://guides.inward2onward.com/business-email-setup-guide.html">
+  <meta property="og:url" content="https://guides.inward2onward.com/business-email-setup-guide.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Inward2Onward">
+  <meta property="og:title" content="How to Set Up Business Email on Desktop & Phone (Step-by-Step)">
+  <meta property="og:description" content="Choose a provider, create a business address, connect desktop + phone, secure it, and build a clean signature — in one sitting.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Set Up Business Email on Desktop & Phone">
+  <meta name="twitter:description" content="A plain guide from Inward2Onward: provider choice, setup on every device, security, and signature.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "name": "How to Set Up Business Email on Desktop and Phone",
+    "description": "Choose an email provider, create a business address on your own domain, connect it on desktop and phone, verify it works, secure it, and build a professional signature.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Inward2Onward LLC",
+      "slogan": "Built Right: Accountable Throughout",
+      "email": "ai@inward2onward.com",
+      "telephone": "+1-623-272-8066",
+      "url": "https://www.inward2onward.com",
+      "founder": "EJ Steele",
+      "sameAs": ["https://www.linkedin.com/in/ejaysteele"]
+    },
+    "step": [
+      {"@type":"HowToStep","name":"Choose a provider","url":"#choose"},
+      {"@type":"HowToStep","name":"Create the business address","url":"#create"},
+      {"@type":"HowToStep","name":"Set it up on desktop","url":"#desktop"},
+      {"@type":"HowToStep","name":"Set it up on your phone","url":"#phone"},
+      {"@type":"HowToStep","name":"Confirm it works","url":"#confirm"},
+      {"@type":"HowToStep","name":"Secure the account","url":"#security"},
+      {"@type":"HowToStep","name":"Build your signature","url":"#signature"}
+    ]
+  }
+  </script>
+<style>
+  :root{
+    --blue-400:#60A5FA; --blue-500:#3B82F6; --blue-600:#2563EB; --blue-700:#1D4ED8;
+    --indigo-600:#6366F1; --indigo-700:#4F46E5;
+    --slate-50:#F8FAFC; --slate-100:#F1F5F9; --slate-200:#E2E8F0; --slate-300:#CBD5E1;
+    --slate-500:#64748B; --slate-600:#475569; --slate-700:#334155; --slate-800:#1E293B; --slate-900:#0F172A;
+    --emerald-500:#10B981; --amber-500:#F59E0B;
+    --grad-brand:linear-gradient(135deg,var(--blue-500),var(--indigo-600));
+    --grad-soft:linear-gradient(180deg,var(--slate-50),rgba(239,246,255,.5));
+    --maxw:820px;
+    --radius:14px;
+    --shadow:0 1px 3px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--slate-700);
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6; font-size:17px;
+    background:
+      radial-gradient(1200px 500px at 50% -200px, rgba(99,102,241,.10), transparent 60%),
+      var(--slate-50);
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+  a{color:var(--blue-700); text-decoration:none}
+  a:hover{text-decoration:underline}
+
+  /* Header */
+  header.hero{
+    background:var(--grad-brand); color:#fff;
+    padding:56px 0 48px; text-align:left;
+  }
+  .eyebrow{
+    display:inline-block; font-size:13px; letter-spacing:.12em; text-transform:uppercase;
+    font-weight:700; color:rgba(255,255,255,.85); margin:0 0 14px;
+  }
+  header.hero h1{font-family:"Playfair Display",Georgia,serif; font-size:36px; line-height:1.12; margin:0 0 14px; font-weight:800; letter-spacing:-.01em}
+  header.hero p{font-size:19px; margin:0; color:rgba(255,255,255,.94); max-width:620px}
+  .hero-meta{margin-top:22px; font-size:14px; color:rgba(255,255,255,.8)}
+
+  /* TOC */
+  nav.toc{
+    background:#fff; border:1px solid var(--slate-200); border-radius:var(--radius);
+    box-shadow:var(--shadow); padding:22px 24px; margin:-28px 0 40px;
+  }
+  nav.toc h2{font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--slate-500); margin:0 0 14px}
+  nav.toc ol{margin:0; padding-left:22px; columns:2; column-gap:28px; font-size:15px}
+  nav.toc li{margin:0 0 8px; break-inside:avoid}
+  nav.toc a{color:var(--slate-700)}
+
+  /* Sections */
+  section{margin:0 0 44px}
+  h2.sec{
+    font-family:"Playfair Display",Georgia,serif;
+    font-size:25px; color:var(--slate-900); font-weight:800; letter-spacing:-.01em;
+    margin:0 0 8px; padding-top:12px;
+  }
+  h2.sec .num{
+    display:inline-flex; align-items:center; justify-content:center;
+    width:30px; height:30px; border-radius:8px; background:var(--grad-brand); color:#fff;
+    font-size:15px; font-weight:700; margin-right:12px; vertical-align:2px;
+  }
+  h3{font-size:18px; color:var(--slate-800); margin:26px 0 6px; font-weight:700}
+  p{margin:0 0 14px}
+  .lead{font-size:18px; color:var(--slate-600)}
+  strong{color:var(--slate-800)}
+
+  ul,ol{margin:0 0 16px; padding-left:22px}
+  li{margin:0 0 8px}
+
+  /* Callouts */
+  .note{
+    border-left:4px solid var(--blue-500); background:linear-gradient(90deg,rgba(59,130,246,.06),transparent);
+    padding:14px 18px; border-radius:0 10px 10px 0; margin:18px 0; font-size:16px;
+  }
+  .note.privacy{border-left-color:var(--indigo-600); background:linear-gradient(90deg,rgba(99,102,241,.07),transparent)}
+  .note.warn{border-left-color:var(--amber-500); background:linear-gradient(90deg,rgba(245,158,11,.08),transparent)}
+  .note .tag{display:block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--slate-500); margin-bottom:4px}
+
+  /* Table */
+  .table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; border-radius:var(--radius); box-shadow:var(--shadow); border:1px solid var(--slate-200)}
+  table{border-collapse:collapse; width:100%; min-width:760px; background:#fff; font-size:14.5px}
+  thead th{
+    background:var(--grad-brand); color:#fff; text-align:left; padding:12px 14px; font-weight:700; font-size:13px;
+    letter-spacing:.02em; position:sticky; top:0;
+  }
+  tbody td{padding:12px 14px; border-top:1px solid var(--slate-200); vertical-align:top; color:var(--slate-600)}
+  tbody tr:nth-child(even){background:var(--slate-50)}
+  tbody td:first-child{font-weight:700; color:var(--slate-800)}
+  .pill{display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; margin-top:4px}
+  .pill.suite{background:rgba(59,130,246,.12); color:var(--blue-700)}
+  .pill.budget{background:rgba(16,185,129,.14); color:#047857}
+  .pill.privacy{background:rgba(99,102,241,.14); color:var(--indigo-700)}
+  .scroll-hint{font-size:13px; color:var(--slate-500); margin:8px 2px 0}
+
+  /* Checklist */
+  .checklist{list-style:none; padding:0; margin:16px 0}
+  .checklist li{
+    position:relative; padding:12px 14px 12px 44px; margin:0 0 8px;
+    background:#fff; border:1px solid var(--slate-200); border-radius:10px; font-size:15.5px; color:var(--slate-700);
+  }
+  .checklist li::before{
+    content:""; position:absolute; left:14px; top:14px; width:18px; height:18px;
+    border:2px solid var(--slate-300); border-radius:5px; background:#fff;
+  }
+  .checklist.done li::before{border-color:var(--emerald-500)}
+
+  /* Cards */
+  .cards{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin:16px 0}
+  .card{background:#fff; border:1px solid var(--slate-200); border-radius:12px; padding:16px 18px; box-shadow:var(--shadow)}
+  .card h4{margin:0 0 6px; font-size:16px; color:var(--slate-800)}
+  .card p{margin:0; font-size:14.5px; color:var(--slate-600)}
+
+  .steps{counter-reset:step; list-style:none; padding:0; margin:16px 0}
+  .steps li{position:relative; padding:0 0 4px 42px; margin:0 0 16px}
+  .steps li::before{
+    counter-increment:step; content:counter(step);
+    position:absolute; left:0; top:-2px; width:28px; height:28px; border-radius:8px;
+    background:var(--grad-brand); color:#fff; font-weight:700; font-size:14px;
+    display:flex; align-items:center; justify-content:center;
+  }
+
+  code{background:var(--slate-100); padding:2px 6px; border-radius:5px; font-size:14px; color:var(--slate-800)}
+
+  /* Handoff */
+  .handoff{
+    background:var(--grad-brand); color:#fff; border-radius:var(--radius); padding:30px 28px; margin:8px 0 20px;
+  }
+  .handoff h2{color:#fff; margin:0 0 10px; font-size:22px}
+  .handoff p{color:rgba(255,255,255,.94); margin:0 0 8px}
+
+  footer{border-top:1px solid var(--slate-200); margin-top:20px; padding:26px 0 60px; color:var(--slate-500); font-size:14px}
+  .divider{height:1px; background:var(--slate-200); border:0; margin:0 0 40px}
+
+  @media (max-width:640px){
+    header.hero h1{font-size:27px}
+    header.hero p{font-size:17px}
+    nav.toc ol{columns:1}
+    .cards{grid-template-columns:1fr}
+    body{font-size:16px}
+    h2.sec{font-size:21px}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Inward2Onward · Practical Guide</span>
+    <h1>Set up your business email — start to finish</h1>
+    <p>One working address that looks like it belongs to a real business, on your computer and your phone, done in one sitting. No jargon.</p>
+    <div class="hero-meta">Written for solo owners, consultants, and small teams · Read time ~15 minutes</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <nav class="toc">
+    <h2>What's inside</h2>
+    <ol>
+      <li><a href="#overview">What you'll get done</a></li>
+      <li><a href="#before">What you need first</a></li>
+      <li><a href="#choose">How to choose a provider</a></li>
+      <li><a href="#compare">Provider comparison</a></li>
+      <li><a href="#create">Create the address</a></li>
+      <li><a href="#desktop">Set it up on desktop</a></li>
+      <li><a href="#phone">Set it up on your phone</a></li>
+      <li><a href="#confirm">Confirm it actually works</a></li>
+      <li><a href="#security">Security basics</a></li>
+      <li><a href="#privacy">Privacy checklist</a></li>
+      <li><a href="#signature">Your email signature</a></li>
+      <li><a href="#trouble">Troubleshooting</a></li>
+      <li><a href="#final">Final checklist</a></li>
+      <li><a href="#next">What comes next</a></li>
+    </ol>
+  </nav>
+
+  <!-- 1 -->
+  <section id="overview">
+    <h2 class="sec"><span class="num">1</span>What you'll get done</h2>
+    <p class="lead">You want an address that looks like it belongs to a real business. <code>you@yourbusiness.com</code>, not <code>yourbusiness1998@gmail.com</code>. That's the whole job here.</p>
+    <p>By the end of this guide you'll have:</p>
+    <ul>
+      <li>Picked the right provider for how you actually work — not just the one everybody names.</li>
+      <li>Created a business address on your own domain.</li>
+      <li>Connected it on your computer and your phone.</li>
+      <li>Sent and received a test message from both, so you know it's live.</li>
+      <li>Locked down the basics — password, two-factor, recovery.</li>
+      <li>Built a clean signature that reads fine on a small screen.</li>
+    </ul>
+    <p>Work through it in order. Each step sets up the next one.</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="before">
+    <h2 class="sec"><span class="num">2</span>What you need first</h2>
+    <p>Three things. Have them ready and the rest goes fast.</p>
+    <div class="cards">
+      <div class="card"><h4>A domain name</h4><p>The part after the @ — <code>yourbusiness.com</code>. If you don't own one yet, you'll register it when you sign up for email, or through a registrar. Budget a few dollars a month.</p></div>
+      <div class="card"><h4>A payment method</h4><p>Business email is a paid service. Entry plans run a few dollars per user per month. A free personal inbox can't put your name on your domain.</p></div>
+      <div class="card"><h4>15–30 quiet minutes</h4><p>Enough to sign up, verify the domain, and connect one device. You can add the phone right after.</p></div>
+    </div>
+    <div class="note">
+      <span class="tag">One decision up front</span>
+      Will this be just you, or a small team with a few addresses? It doesn't change the steps much. It does change which plan fits. Keep the answer in mind as you read the next section.
+    </div>
+  </section>
+
+  <!-- 3 -->
+  <section id="choose">
+    <h2 class="sec"><span class="num">3</span>How to choose a provider</h2>
+    <p>There's no single best one. There's the one that fits how you work. Four things pull the decision:</p>
+    <h3>Convenience</h3>
+    <p>Do you already live in Google Docs or Microsoft Word all day? Matching your email to that saves friction. Calendar, files, and video are all in one place.</p>
+    <h3>Cost</h3>
+    <p>If you want a professional address and not much else, you're overpaying for a full productivity suite. Simpler providers do email on your domain for a fraction of the price.</p>
+    <h3>Privacy</h3>
+    <p>How much does it matter to you who can read your mail, and how your data gets used? For some businesses this is a nice-to-have. For others — coaching, legal, health, anything with sensitive client conversations — it's the whole point.</p>
+    <h3>Ecosystem fit</h3>
+    <p>Think past email. Do you need shared calendars, document editing, large file storage, team video? A suite covers all of it. A focused email host does one thing well and leaves the rest to you.</p>
+    <div class="note privacy">
+      <span class="tag">The short version</span>
+      Live in Google or Microsoft already? Match it. Just want a real address cheaply? Go simpler. Privacy is a first-class reason to buy, not an afterthought? Look at Fastmail or Proton. The table below lays it out.
+    </div>
+  </section>
+
+  <!-- 4 -->
+  <section id="compare">
+    <h2 class="sec"><span class="num">4</span>Provider comparison</h2>
+    <p>Six solid options, grouped by what they're for. Prices are approximate entry rates as of mid-2026 and shift with billing term and promotions — check the current number on the provider's own site before you buy.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Provider</th><th>Best for</th><th>Main strengths</th><th>Tradeoffs</th><th>Privacy posture</th><th>Typical fit</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Google Workspace<br><span class="pill suite">Business suite</span></td>
+            <td>People who already work in Gmail, Docs, and Drive.</td>
+            <td>Familiar interface, strong search, Docs/Sheets/Meet, deep app ecosystem. From ~$7–8/user/mo.</td>
+            <td>Data powers a broader ads-and-services business; more features than an email-only user needs.</td>
+            <td>Standard commercial. Encrypted in transit and at rest; Google can access content to run services.</td>
+            <td>Solo owners and teams who want one familiar toolkit for everything.</td>
+          </tr>
+          <tr>
+            <td>Microsoft 365<br><span class="pill suite">Business suite</span></td>
+            <td>People who live in Outlook, Word, and Excel.</td>
+            <td>Outlook + full Office apps, Teams, OneDrive, widely expected in corporate settings. From ~$6–7/user/mo.</td>
+            <td>Plan lineup can feel complex; heavier than email-only needs.</td>
+            <td>Standard commercial. Enterprise-grade controls; content accessible to run services.</td>
+            <td>Teams that need Office and Teams alongside email.</td>
+          </tr>
+          <tr>
+            <td>Zoho Mail<br><span class="pill budget">Budget</span></td>
+            <td>Owners who want a real address without paying suite prices.</td>
+            <td>Clean webmail, custom domain, light office apps. Free tier for a few users; paid from ~$1/user/mo.</td>
+            <td>Smaller ecosystem; fewer third-party integrations than the giants.</td>
+            <td>Business-friendly; sells services, not ads. No ad targeting on paid mail.</td>
+            <td>Cost-conscious solos and small teams who mainly need email.</td>
+          </tr>
+          <tr>
+            <td>Namecheap Private Email<br><span class="pill budget">Budget</span></td>
+            <td>People who just want a mailbox on their domain, cheap.</td>
+            <td>Very low cost, simple setup, tidy webmail. From ~$1–2/mailbox/mo.</td>
+            <td>Email-first — no full office suite; fewer extras.</td>
+            <td>Straightforward host; standard commercial handling, no ad profiling.</td>
+            <td>Solos who bought a domain and want matching email, nothing more.</td>
+          </tr>
+          <tr>
+            <td>Fastmail<br><span class="pill privacy">Privacy</span></td>
+            <td>People who want a clean, fast inbox and more control.</td>
+            <td>Polished apps, excellent aliases and masked email, no ad tracking. From ~$4–6/user/mo.</td>
+            <td>No bundled office suite; you supply docs and video separately.</td>
+            <td>Privacy-respecting by design. Not end-to-end encrypted by default — protects your data, doesn't hide it from the provider.</td>
+            <td>Owners who value a calm, private, well-built email experience.</td>
+          </tr>
+          <tr>
+            <td>Proton Mail<br><span class="pill privacy">Privacy</span></td>
+            <td>Businesses that treat confidentiality as the point.</td>
+            <td>End-to-end and zero-access encryption, based under strong privacy law. Free personal tier; business from ~$8/user/mo.</td>
+            <td>Encryption adds a few extra steps for some workflows; smaller app ecosystem.</td>
+            <td>Privacy-first. Zero-access encryption means Proton itself can't read your stored mail.</td>
+            <td>Coaches, lawyers, clinicians — anyone with sensitive client mail.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="scroll-hint">↔ Swipe the table sideways on a phone to see every column.</p>
+    <div class="note privacy">
+      <span class="tag">A note on encryption</span>
+      "Privacy-focused" and "every message encrypted end-to-end" are not the same thing. Fastmail protects your data well but can technically access it. Proton uses zero-access encryption, so it can't read your stored mail — but end-to-end protection only fully applies when the person on the other end is set up for it too. Know which one you're buying.
+    </div>
+  </section>
+
+  <!-- 5 -->
+  <section id="create">
+    <h2 class="sec"><span class="num">5</span>Create the business address</h2>
+    <p>Once you've picked a provider, the flow is the same everywhere:</p>
+    <ol class="steps">
+      <li><strong>Sign up and choose a plan.</strong> Start with the entry business plan. You can move up later if you outgrow it.</li>
+      <li><strong>Connect your domain.</strong> Either register a new domain during signup, or point a domain you already own. The provider walks you through it.</li>
+      <li><strong>Verify the domain.</strong> You'll add a small verification record (and mail records) at wherever your domain lives. The provider gives you the exact values to paste. This proves the domain is yours and tells the internet where your mail should go. Give it up to a few hours to take effect.</li>
+      <li><strong>Create your address.</strong> Pick the name. Keep it clean and predictable.</li>
+    </ol>
+    <h3>Which name to use</h3>
+    <p>Match the address to the job:</p>
+    <ul>
+      <li><code>you@yourbusiness.com</code> — you, personally. Good for real relationships and sales.</li>
+      <li><code>hello@yourbusiness.com</code> — a friendly front door for a small business.</li>
+      <li><code>info@yourbusiness.com</code> — general inbox for questions and forms.</li>
+    </ul>
+    <p>Starting solo? Use your name. It's warmer, and people are writing to <em>you</em>.</p>
+  </section>
+
+  <!-- 6 -->
+  <section id="desktop">
+    <h2 class="sec"><span class="num">6</span>Set it up on desktop</h2>
+    <p>You've got two honest choices. Both are fine.</p>
+    <div class="cards">
+      <div class="card"><h4>Use the provider's webmail</h4><p>Open a browser, go to the provider's site, log in. Nothing to install. Simplest way to start, and you can always add an app later.</p></div>
+      <div class="card"><h4>Use a mail app</h4><p>Apple Mail, Outlook, or the provider's own desktop app. Your mail sits alongside your other accounts in one place.</p></div>
+    </div>
+    <h3>To add it to a mail app</h3>
+    <ol class="steps">
+      <li>Open the app's <strong>Add Account</strong> screen (usually under Settings or Accounts).</li>
+      <li>Pick your provider from the list — or choose <strong>Other / IMAP</strong> if it's not listed.</li>
+      <li>Enter your full address and password. For the big providers the app fills in the technical settings for you.</li>
+      <li>If it asks for server details, copy them from your provider's setup help page. They'll list an incoming (IMAP) and outgoing (SMTP) server.</li>
+    </ol>
+    <div class="note">
+      <span class="tag">Small tip</span>
+      Choose IMAP, not POP, when given the option. IMAP keeps every device in sync. POP tends to pull mail down to one machine and leave the others out of step.
+    </div>
+  </section>
+
+  <!-- 7 -->
+  <section id="phone">
+    <h2 class="sec"><span class="num">7</span>Set it up on your phone</h2>
+    <p>Same idea, smaller screen. Two paths:</p>
+    <h3>The provider's own app (easiest)</h3>
+    <p>Install the Gmail, Outlook, Proton, or Fastmail app from the App Store or Google Play. Sign in with your address and password. Done. These apps handle setup themselves and usually offer the strongest security options.</p>
+    <h3>The built-in mail app</h3>
+    <ul>
+      <li><strong>iPhone:</strong> Settings → Mail → Accounts → Add Account. Pick your provider, or "Other," then enter your address and password.</li>
+      <li><strong>Android:</strong> Open Gmail or your mail app → add account → choose the provider or "Other," then sign in.</li>
+    </ul>
+    <div class="note warn">
+      <span class="tag">If sign-in gets blocked</span>
+      Some providers need an <strong>app password</strong> or an in-app approval when you connect a non-native app, especially with two-factor turned on. If your normal password is refused, check the provider's security page for "app password" and use that instead.
+    </div>
+  </section>
+
+  <!-- 8 -->
+  <section id="confirm">
+    <h2 class="sec"><span class="num">8</span>Confirm it actually works</h2>
+    <p>Don't assume. Test it. Five minutes now saves a lost email later.</p>
+    <ol class="steps">
+      <li><strong>Send yourself a test</strong> from your new address to a personal account (a Gmail or the like).</li>
+      <li><strong>Reply from that personal account</strong> back to your business address.</li>
+      <li><strong>Check it arrived</strong> in your inbox — on desktop <em>and</em> on your phone.</li>
+      <li><strong>Send one from the phone too.</strong> Confirm both directions work from both devices.</li>
+      <li><strong>Watch the sync.</strong> Read the message on your phone, then check your computer. It should show as read there too. That's IMAP doing its job.</li>
+    </ol>
+    <p>If the test lands in spam on the receiving side, that usually settles as your domain builds a sending history. If it keeps happening, the troubleshooting section covers it.</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="security">
+    <h2 class="sec"><span class="num">9</span>Security basics</h2>
+    <p>Your email is the master key to almost everything else — password resets all land here. Spend ten minutes locking it down.</p>
+    <h3>Password</h3>
+    <p>Use a strong, unique password you've never used anywhere else. Store it in a password manager so you don't have to remember it. Reusing a password is the single most common way inboxes get taken over.</p>
+    <h3>Two-factor authentication (2FA)</h3>
+    <p>Turn it on. It asks for a second proof — a code or a tap — when someone logs in. That makes a stolen password far less useful on its own. An authenticator app or a passkey is stronger than text-message codes; use those if your provider offers them.</p>
+    <h3>Recovery</h3>
+    <p>Set a recovery email and phone number, and keep them current. Save any recovery codes somewhere safe that isn't your phone. If you ever lose your device, that's how you get back in.</p>
+    <div class="note">
+      <span class="tag">Plain truth</span>
+      No setup makes an account impossible to breach. A unique password plus 2FA plus current recovery puts you well ahead of most, and that's the goal here.
+    </div>
+  </section>
+
+  <!-- 10 -->
+  <section id="privacy">
+    <h2 class="sec"><span class="num">10</span>Privacy &amp; secure communications checklist</h2>
+    <p>Run down this list once. Tick each item. It won't take long, and it's the difference between "I have email" and "I have email I can trust."</p>
+    <ul class="checklist done">
+      <li>Use a strong, unique password for this account — nothing reused.</li>
+      <li>Save that password in a password manager.</li>
+      <li>Turn on two-factor authentication.</li>
+      <li>Use an authenticator app or passkey if your provider supports it.</li>
+      <li>Save recovery codes somewhere safe and separate from your phone.</li>
+      <li>Confirm your recovery email and phone number are current.</li>
+      <li>Review active login sessions and sign out of anything you don't recognize.</li>
+      <li>Remove third-party app access you no longer use.</li>
+      <li>Stay alert to phishing — fake login pages and urgent payment requests.</li>
+      <li>Use aliases or alternate addresses to keep your main inbox private.</li>
+      <li>Confirm you're on the provider's official website and official app.</li>
+      <li>Turn on privacy features your provider offers — masked email, image protection.</li>
+    </ul>
+  </section>
+
+  <!-- 11 -->
+  <section id="signature">
+    <h2 class="sec"><span class="num">11</span>Your email signature</h2>
+    <p>A signature is a business card, not a billboard. The best ones are short, easy to read, and work on a phone. Here's how to build one.</p>
+    <h3>What to include</h3>
+    <ul>
+      <li>Full name</li>
+      <li>Job title or role</li>
+      <li>Company name</li>
+      <li>Direct phone number</li>
+      <li>Email address</li>
+      <li>Website, if it's relevant</li>
+      <li>Optional: one LinkedIn or scheduling link</li>
+      <li>Optional: a small, readable company logo</li>
+    </ul>
+    <h3>What to leave out</h3>
+    <p>Quotes. Long taglines. A wall of social icons. Big images and banners. Legal disclaimers you don't actually need. Every extra line is one more thing between the reader and your name.</p>
+    <h3>Keep it readable on a phone</h3>
+    <ul>
+      <li>Short and clean — a handful of lines, not a paragraph.</li>
+      <li>A simple, standard font. No decorative type.</li>
+      <li>Skip large images; they break, load slowly, or get flagged.</li>
+      <li>Set the same signature on desktop and phone so you're consistent everywhere.</li>
+      <li>Send yourself a test and read it on your phone before you call it done.</li>
+    </ul>
+    <div class="note">
+      <span class="tag">A clean example</span>
+      <strong>EJ Steele</strong><br>
+      Inward2Onward LLC<br>
+      623.272.8066 · ai@inward2onward.com<br>
+      inward2onward.com · Book a call<br>
+      Built Right: Accountable Throughout
+    </div>
+  </section>
+
+  <!-- 12 -->
+  <section id="trouble">
+    <h2 class="sec"><span class="num">12</span>Troubleshooting</h2>
+    <h3>I can't log in</h3>
+    <p>Check for typos in the address and password first. If 2FA is on and an app won't accept your normal password, you likely need an <strong>app password</strong> from the provider's security page. Still stuck? Use "forgot password" — this is why you set recovery.</p>
+    <h3>Mail is missing</h3>
+    <p>Check spam and other folders. Confirm you're set to IMAP, not POP — POP can pull messages onto one device and hide them from the others. Search by sender or subject before assuming it's gone.</p>
+    <h3>My devices are out of sync</h3>
+    <p>Almost always POP instead of IMAP, or a device that's offline. Remove and re-add the account as IMAP, and make sure each device has a connection.</p>
+    <h3>My mail lands in other people's spam</h3>
+    <p>Usually a new domain that hasn't built a reputation yet — it settles with time. If it persists, confirm your provider's recommended mail records are in place at your domain. Your provider's help page lists them.</p>
+    <h3>The domain won't verify</h3>
+    <p>Records can take a few hours to spread. Double-check you pasted the exact values, with no extra spaces, at the right domain. Wait, then try again.</p>
+  </section>
+
+  <!-- 13 -->
+  <section id="final">
+    <h2 class="sec"><span class="num">13</span>Final checklist</h2>
+    <p>If every box here is true, you're done.</p>
+    <ul class="checklist done">
+      <li>I picked a provider that fits how I actually work.</li>
+      <li>My business address is created on my own domain.</li>
+      <li>It's connected on my computer.</li>
+      <li>It's connected on my phone.</li>
+      <li>I sent and received a test from both devices.</li>
+      <li>Read status syncs across my devices.</li>
+      <li>Strong unique password, saved in a password manager.</li>
+      <li>Two-factor authentication is on.</li>
+      <li>Recovery email, phone, and codes are set and current.</li>
+      <li>My signature is short, clean, and reads fine on a phone.</li>
+    </ul>
+  </section>
+
+  <hr class="divider">
+
+  <!-- 14 -->
+  <section id="next">
+    <div class="handoff">
+      <h2>What comes next</h2>
+      <p>You've got a professional inbox that works. For most businesses, that's plenty.</p>
+      <p>But if your work involves conversations that need to stay private — client details, health, legal, money — there's a next step worth taking: making your business communication genuinely private and secure, not just professional-looking. That's where encrypted providers like Proton earn their place, and where the difference between "encrypted in transit" and "only you can read it" starts to matter.</p>
+      <p style="margin-top:14px"><strong>Next guide:</strong> <a href="private-secure-communication-guide.html" style="color:#fff; text-decoration:underline">Private &amp; secure business communication</a> — a plain path to keeping client conversations yours.</p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Inward2Onward LLC</strong> — Built Right: Accountable Throughout</p>
+    <p>EJ Steele · <a href="tel:+16232728066">623.272.8066</a> · <a href="mailto:ai@inward2onward.com">ai@inward2onward.com</a></p>
+    <p><a href="https://www.inward2onward.com">inward2onward.com</a> · <a href="https://www.linkedin.com/in/ejaysteele">LinkedIn</a> · <a href="https://calendly.com/ej--33/ai-powered-communications">Book a call</a></p>
+    <p style="font-size:13px"><strong>More in this series:</strong> <a href="business-email-setup-checklist.html">One-page checklist</a> · <a href="business-email-faq.html">FAQ</a></p>
+    <p style="font-size:13px; color:var(--slate-500)">Provider names and prices are for reference only and change over time — confirm current details on each provider's official site. This guide is educational and not a security guarantee.</p>
+  </div>
+</footer>
+
+</body>
+</html>

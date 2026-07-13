@@ -1,0 +1,6 @@
+# Inward2Onward — allow all crawlers (AEO/SEO/AIO/GEO/SXO).
+User-agent: *
+Allow: /
+
+# Update this if your domain/path differs from the assumption below.
+Sitemap: https://guides.inward2onward.com/sitemap.xml

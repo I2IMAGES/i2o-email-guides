@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Private &amp; Secure Business Communication — A Plain Guide | Inward2Onward</title>
+<meta name="description" content="A plain, non-alarmist guide to making your business communication genuinely private and secure: what encryption really means, choosing a private email provider, stopping brand impersonation, and locking down messages, files, and devices. By Inward2Onward.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Inward2Onward">
+<link rel="canonical" href="https://guides.inward2onward.com/private-secure-communication-guide.html">
+<meta property="og:url" content="https://guides.inward2onward.com/private-secure-communication-guide.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Inward2Onward">
+<meta property="og:title" content="Private & Secure Business Communication — A Plain Guide">
+<meta property="og:description" content="What encryption really means, how to pick a private email provider, stop impersonation of your domain, and secure messages, files, and devices — without the fear.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Private & Secure Business Communication">
+<meta name="twitter:description" content="A plain guide from Inward2Onward to keeping business conversations genuinely private.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Private & Secure Business Communication — A Plain Guide",
+  "description": "What encryption really means, how to choose a private email provider, how to stop impersonation of your domain, and how to secure messages, files, and devices.",
+  "author": { "@type": "Organization", "name": "Inward2Onward LLC" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Inward2Onward LLC",
+    "slogan": "Built Right: Accountable Throughout",
+    "email": "ai@inward2onward.com",
+    "telephone": "+1-623-272-8066",
+    "url": "https://www.inward2onward.com",
+    "founder": "EJ Steele",
+    "sameAs": ["https://www.linkedin.com/in/ejaysteele"]
+  }
+}
+</script>
+<style>
+  :root{
+    --blue-400:#60A5FA; --blue-500:#3B82F6; --blue-600:#2563EB; --blue-700:#1D4ED8;
+    --indigo-600:#6366F1; --indigo-700:#4F46E5;
+    --slate-50:#F8FAFC; --slate-100:#F1F5F9; --slate-200:#E2E8F0; --slate-300:#CBD5E1;
+    --slate-500:#64748B; --slate-600:#475569; --slate-700:#334155; --slate-800:#1E293B; --slate-900:#0F172A;
+    --emerald-500:#10B981; --amber-500:#F59E0B;
+    --grad-brand:linear-gradient(135deg,var(--blue-500),var(--indigo-600));
+    --maxw:820px; --radius:14px; --shadow:0 1px 3px rgba(15,23,42,.06),0 8px 24px rgba(15,23,42,.06);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; color:var(--slate-700); font-size:17px; line-height:1.6;
+    font-family:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    background:radial-gradient(1200px 500px at 50% -200px,rgba(99,102,241,.10),transparent 60%),var(--slate-50);
+  }
+  .wrap{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+  a{color:var(--blue-700); text-decoration:none} a:hover{text-decoration:underline}
+  header.hero{background:var(--grad-brand); color:#fff; padding:56px 0 48px}
+  .eyebrow{display:inline-block; font-size:13px; letter-spacing:.12em; text-transform:uppercase; font-weight:700; color:rgba(255,255,255,.85); margin:0 0 14px}
+  header.hero h1{font-family:"Playfair Display",Georgia,serif; font-size:36px; line-height:1.12; margin:0 0 14px; font-weight:800; letter-spacing:-.01em}
+  header.hero p{font-size:19px; margin:0; color:rgba(255,255,255,.94); max-width:620px}
+  .hero-meta{margin-top:20px; font-size:14px; color:rgba(255,255,255,.8)}
+  nav.toc{background:#fff; border:1px solid var(--slate-200); border-radius:var(--radius); box-shadow:var(--shadow); padding:22px 24px; margin:-28px 0 40px}
+  nav.toc h2{font-size:13px; text-transform:uppercase; letter-spacing:.1em; color:var(--slate-500); margin:0 0 14px}
+  nav.toc ol{margin:0; padding-left:22px; columns:2; column-gap:28px; font-size:15px}
+  nav.toc li{margin:0 0 8px; break-inside:avoid} nav.toc a{color:var(--slate-700)}
+  section{margin:0 0 44px}
+  h2.sec{font-family:"Playfair Display",Georgia,serif; font-size:25px; color:var(--slate-900); font-weight:800; letter-spacing:-.01em; margin:0 0 8px; padding-top:12px}
+  h2.sec .num{display:inline-flex; align-items:center; justify-content:center; width:30px; height:30px; border-radius:8px; background:var(--grad-brand); color:#fff; font-size:15px; font-weight:700; margin-right:12px; vertical-align:3px; font-family:"Inter",sans-serif}
+  h3{font-size:18px; color:var(--slate-800); margin:24px 0 6px; font-weight:700}
+  p{margin:0 0 14px} .lead{font-size:18px; color:var(--slate-600)} strong{color:var(--slate-800)}
+  ul,ol{margin:0 0 16px; padding-left:22px} li{margin:0 0 8px}
+  .note{border-left:4px solid var(--blue-500); background:linear-gradient(90deg,rgba(59,130,246,.06),transparent); padding:14px 18px; border-radius:0 10px 10px 0; margin:18px 0; font-size:16px}
+  .note.privacy{border-left-color:var(--indigo-600); background:linear-gradient(90deg,rgba(99,102,241,.07),transparent)}
+  .note.warn{border-left-color:var(--amber-500); background:linear-gradient(90deg,rgba(245,158,11,.08),transparent)}
+  .note .tag{display:block; font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:var(--slate-500); margin-bottom:4px}
+  .table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; border-radius:var(--radius); box-shadow:var(--shadow); border:1px solid var(--slate-200)}
+  table{border-collapse:collapse; width:100%; min-width:680px; background:#fff; font-size:14.5px}
+  thead th{background:var(--grad-brand); color:#fff; text-align:left; padding:12px 14px; font-weight:700; font-size:13px}
+  tbody td{padding:12px 14px; border-top:1px solid var(--slate-200); vertical-align:top; color:var(--slate-600)}
+  tbody tr:nth-child(even){background:var(--slate-50)} tbody td:first-child{font-weight:700; color:var(--slate-800)}
+  .scroll-hint{font-size:13px; color:var(--slate-500); margin:8px 2px 0}
+  .tier{display:grid; grid-template-columns:1fr 1fr 1fr; gap:14px; margin:16px 0}
+  .tcard{background:#fff; border:1px solid var(--slate-200); border-radius:12px; padding:16px 18px; box-shadow:var(--shadow)}
+  .tcard h4{margin:0 0 8px; font-size:15px; color:#fff; display:inline-block; padding:3px 10px; border-radius:999px; background:var(--grad-brand)}
+  .tcard.b h4{background:linear-gradient(135deg,var(--indigo-600),var(--indigo-700))}
+  .tcard.c h4{background:linear-gradient(135deg,#0f766e,var(--emerald-500))}
+  .tcard ul{padding-left:18px; margin:8px 0 0; font-size:14px}
+  .checklist{list-style:none; padding:0; margin:16px 0}
+  .checklist li{position:relative; padding:12px 14px 12px 44px; margin:0 0 8px; background:#fff; border:1px solid var(--slate-200); border-radius:10px; font-size:15.5px; color:var(--slate-700)}
+  .checklist li::before{content:""; position:absolute; left:14px; top:14px; width:18px; height:18px; border:2px solid var(--emerald-500); border-radius:5px; background:#fff}
+  code{background:var(--slate-100); padding:2px 6px; border-radius:5px; font-size:14px; color:var(--slate-800)}
+  .handoff{background:var(--grad-brand); color:#fff; border-radius:var(--radius); padding:30px 28px; margin:8px 0 20px}
+  .handoff h2{font-family:"Playfair Display",Georgia,serif; color:#fff; margin:0 0 10px; font-size:22px}
+  .handoff p{color:rgba(255,255,255,.94); margin:0 0 8px} .handoff a{color:#fff; text-decoration:underline}
+  footer{border-top:1px solid var(--slate-200); margin-top:20px; padding:26px 0 60px; color:var(--slate-500); font-size:14px}
+  .divider{height:1px; background:var(--slate-200); border:0; margin:0 0 40px}
+  @media (max-width:640px){ header.hero h1{font-size:27px} header.hero p{font-size:17px} nav.toc ol{columns:1} .tier{grid-template-columns:1fr} body{font-size:16px} h2.sec{font-size:22px} }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Inward2Onward · Practical Guide</span>
+    <h1>Make your business communication private and secure</h1>
+    <p>Professional-looking and private are two different jobs. This is how you do the second one — without the fear, and without buying more than you need.</p>
+    <div class="hero-meta">The follow-up to the Business Email Setup Guide · Read time ~15 minutes</div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <nav class="toc">
+    <h2>What's inside</h2>
+    <ol>
+      <li><a href="#why">Why this is a separate job</a></li>
+      <li><a href="#need">Do you actually need this?</a></li>
+      <li><a href="#words">The words that matter</a></li>
+      <li><a href="#provider">Choose a private provider</a></li>
+      <li><a href="#impersonation">Stop people impersonating you</a></li>
+      <li><a href="#account">Lock down the account</a></li>
+      <li><a href="#beyond">Secure the rest of the conversation</a></li>
+      <li><a href="#devices">Devices and habits</a></li>
+      <li><a href="#path">Pick your level</a></li>
+      <li><a href="#checklist">Private comms checklist</a></li>
+      <li><a href="#myths">Three myths to drop</a></li>
+      <li><a href="#next">Where this leaves you</a></li>
+    </ol>
+  </nav>
+
+  <section id="why">
+    <h2 class="sec"><span class="num">1</span>Why this is a separate job</h2>
+    <p class="lead">A professional address makes you look like a real business. It does not make your conversations private. Those are two different jobs, and most people finish the first and assume they got the second for free.</p>
+    <p>Your standard business inbox — Gmail, Outlook — encrypts your mail so a stranger on the network can't read it, and so it isn't sitting in plain text on a hard drive. That's real protection, and for a lot of businesses it's enough. But the provider itself can still access your messages to run its services. If your work involves conversations that need to stay strictly between you and the other person — client finances, health details, legal matters, anything you'd hate to see leaked — you want more than "looks professional."</p>
+    <p><strong>One takeaway:</strong> decide what actually needs protecting before you buy anything. Then protect that, and don't let anyone scare you into protecting everything.</p>
+  </section>
+
+  <section id="need">
+    <h2 class="sec"><span class="num">2</span>Do you actually need this?</h2>
+    <p>Be honest about your own work. Most of this guide is optional for most businesses. It earns its place when the answer to any of these is yes:</p>
+    <ul>
+      <li>You handle other people's <strong>money, health, legal, or identity</strong> details.</li>
+      <li>You're bound by rules — HIPAA, a client contract, a professional code — to keep communications confidential.</li>
+      <li>A single leaked thread would genuinely damage a client or your reputation.</li>
+      <li>You've already been targeted — impersonation, a phishing attempt, a client who got a fake invoice "from you."</li>
+    </ul>
+    <p>If none of those fit, do the basics in Section 6 and stop there. If one or more fit, keep reading — and match your effort to the risk, not to the scariest thing you can imagine.</p>
+  </section>
+
+  <section id="words">
+    <h2 class="sec"><span class="num">3</span>The words that matter</h2>
+    <p>Four terms get used loosely and sold aggressively. Here's what each actually means, in plain language.</p>
+    <h3>Encryption in transit</h3>
+    <p>Your message is scrambled while it travels between servers, so someone tapping the connection can't read it. Standard on all major providers. Good, and not enough on its own.</p>
+    <h3>Encryption at rest</h3>
+    <p>Your message is stored scrambled on the provider's servers, not as plain text. Also standard on major providers. But the provider holds the keys, so it can still unscramble your mail to run features or if legally required.</p>
+    <h3>Zero-access encryption</h3>
+    <p>Your stored mail is encrypted with a key only <em>you</em> hold. The provider can't read it — not for features, not under legal pressure, not after a breach — because it doesn't have the key. This is the line between "they protect your data" and "they can't read your data." Proton is the best-known example.</p>
+    <h3>End-to-end encryption (E2E)</h3>
+    <p>Only you and the person you're writing to can read the message. Not even the provider can. The catch: it fully applies only when <strong>both sides</strong> are set up for it. Email between two Proton users is automatically end-to-end encrypted; email to an outside address usually isn't, unless you send it as a password-protected message or both sides use the same encryption standard.</p>
+    <div class="note privacy">
+      <span class="tag">The confusion to avoid</span>
+      "Privacy-focused provider" and "every message end-to-end encrypted" are not the same claim. A private provider protects your data and your privacy as a company. End-to-end is a property of a specific message, and it depends on who's on the other end.
+    </div>
+  </section>
+
+  <section id="provider">
+    <h2 class="sec"><span class="num">4</span>Choose a private provider</h2>
+    <p>If you decided you need more than standard business mail, these are the main options. Pick on encryption model and how much you need real business features.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Provider</th><th>Best for</th><th>Encryption model</th><th>Tradeoffs</th><th>Typical fit</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Proton Mail</td>
+            <td>Businesses that want strong privacy plus real business features.</td>
+            <td>Zero-access storage; end-to-end automatic between Proton users, and via PGP or password-protected messages to outsiders.</td>
+            <td>External E2E needs setup on both sides; smaller app ecosystem than the giants.</td>
+            <td>Coaches, lawyers, clinicians, advisors handling sensitive client mail.</td>
+          </tr>
+          <tr>
+            <td>Tuta (formerly Tutanota)</td>
+            <td>People who want the most content encrypted, at low cost.</td>
+            <td>End-to-end and zero-access; also encrypts subject lines, attachments, contacts, and calendar. Uses quantum-safe algorithms.</td>
+            <td>No PGP, so mail to outside addresses isn't E2E by default; fewer business features than Proton (no SMTP relay, group addresses, retention policies).</td>
+            <td>Solos and small teams who want maximum encryption on a budget.</td>
+          </tr>
+          <tr>
+            <td>Fastmail</td>
+            <td>People who want a private, well-built inbox — not maximum secrecy.</td>
+            <td>Encrypted in transit and at rest; <em>not</em> end-to-end or zero-access by default.</td>
+            <td>Protects your data and privacy, but can technically access your mail. Not for "no one but us can ever read this."</td>
+            <td>Businesses prioritizing a clean, ad-free, private experience over strict secrecy.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="scroll-hint">↔ Swipe the table sideways on a phone to see every column.</p>
+    <div class="note">
+      <span class="tag">A word on the big suites</span>
+      Google Workspace and Microsoft 365 offer added encryption features on higher tiers, but they aren't zero-access — the provider still holds keys. If "the provider can't read it" is your requirement, that points you to Proton or Tuta, not an add-on.
+    </div>
+  </section>
+
+  <section id="impersonation">
+    <h2 class="sec"><span class="num">5</span>Stop people impersonating you</h2>
+    <p>Here's the threat most small businesses overlook: not someone reading your mail, but someone <strong>sending mail as you</strong>. A scammer spoofs your domain, emails your client a fake invoice, and your name takes the hit. Three small settings at your domain shut that down. You set them once.</p>
+    <h3>The three records, in plain terms</h3>
+    <ul>
+      <li><strong>SPF</strong> — a list of who's allowed to send email for your domain. Mail from anyone else looks unauthorized.</li>
+      <li><strong>DKIM</strong> — a tamper-proof stamp on your outgoing mail that proves it really came from you and wasn't altered on the way.</li>
+      <li><strong>DMARC</strong> — your instruction for what to do with mail that fails those checks: ignore, quarantine, or reject. It also sends you reports on who's trying to impersonate you.</li>
+    </ul>
+    <p>You don't need to understand the cryptography. Your email provider publishes the exact values and a setup page; you paste them at your domain, the same place you verified it during setup. Turning these on protects your clients from fakes and helps your real mail stay out of spam.</p>
+    <div class="note warn">
+      <span class="tag">Do this even if you skip everything else</span>
+      SPF, DKIM, and DMARC are the highest-value, lowest-effort security step for a small business. They cost nothing, take minutes, and defend the one thing you can't afford to lose — clients trusting that mail from your name is really from you.
+    </div>
+  </section>
+
+  <section id="account">
+    <h2 class="sec"><span class="num">6</span>Lock down the account</h2>
+    <p>This is the floor, private provider or not. If you did the basics in the setup guide, you're most of the way there. Go one level further:</p>
+    <ul>
+      <li><strong>Password manager</strong> for every login — unique passwords you never have to remember or reuse.</li>
+      <li><strong>Two-factor on, upgraded.</strong> Prefer a <strong>passkey</strong> or a <strong>hardware security key</strong> over text-message codes; they resist phishing in a way SMS can't.</li>
+      <li><strong>Aliases or masked email.</strong> Hand out a throwaway address for sign-ups and forms, and keep your real address for people who matter. If an alias starts getting spam, you turn it off.</li>
+      <li><strong>Know a phishing attempt.</strong> Urgency, a login link you didn't expect, a payment change request — slow down and verify through a channel you already trust.</li>
+    </ul>
+  </section>
+
+  <section id="beyond">
+    <h2 class="sec"><span class="num">7</span>Secure the rest of the conversation</h2>
+    <p>Email is only one channel. "Private communication" falls apart if the sensitive part just moves to a text or a shared file. Cover the whole conversation.</p>
+    <h3>Messaging</h3>
+    <p>For genuinely private back-and-forth, use an end-to-end encrypted messenger like <strong>Signal</strong> rather than SMS. SMS is not private and can be intercepted.</p>
+    <h3>Sending something sensitive by email</h3>
+    <p>Don't paste a password, account number, or private document into a normal email. Use your provider's <strong>password-protected or expiring message</strong> feature, or share it through an encrypted link — and send the password by a different channel.</p>
+    <h3>Files and documents</h3>
+    <p>Share sensitive files through a service that encrypts them and lets you set access and expiry, not as open attachments that live in inboxes forever. Give the least access needed, and remove it when the work's done.</p>
+    <h3>Calendar and notes</h3>
+    <p>Remember that meeting titles, notes, and attachments can hold sensitive details too. If you went with an encrypted provider, keep those inside it rather than scattering them across less-private apps.</p>
+  </section>
+
+  <section id="devices">
+    <h2 class="sec"><span class="num">8</span>Devices and habits</h2>
+    <p>The strongest email in the world doesn't help if your laptop is unlocked and unencrypted. The habits are boring and they work.</p>
+    <ul>
+      <li><strong>Turn on device encryption</strong> (FileVault on Mac, BitLocker or device encryption on Windows, on by default on modern phones).</li>
+      <li><strong>Lock every device</strong> with a strong passcode or biometric, set to lock quickly.</li>
+      <li><strong>Keep software updated</strong> — most real attacks use known holes that an update already closed.</li>
+      <li><strong>On public Wi-Fi</strong>, use a reputable <strong>VPN</strong>, or just tether to your phone. A VPN hides your connection; it does not make your email itself private — that's a separate job.</li>
+      <li><strong>Review who has access</strong> to shared inboxes, files, and apps, and remove people and old connections you don't need.</li>
+    </ul>
+  </section>
+
+  <section id="path">
+    <h2 class="sec"><span class="num">9</span>Pick your level</h2>
+    <p>Don't do everything. Pick the tier that matches your risk and start there.</p>
+    <div class="tier">
+      <div class="tcard">
+        <h4>Good</h4>
+        <ul>
+          <li>Standard business email, well secured</li>
+          <li>Password manager + 2FA</li>
+          <li>SPF, DKIM, DMARC turned on</li>
+          <li>Aliases for sign-ups</li>
+        </ul>
+      </div>
+      <div class="tcard b">
+        <h4>Better</h4>
+        <ul>
+          <li>Everything in Good</li>
+          <li>A private provider (Proton or Tuta)</li>
+          <li>Passkey or hardware key</li>
+          <li>Signal for sensitive chats</li>
+          <li>Password-protected messages for sensitive info</li>
+        </ul>
+      </div>
+      <div class="tcard c">
+        <h4>Most private</h4>
+        <ul>
+          <li>Everything in Better</li>
+          <li>Zero-access mail, calendar, and files in one encrypted suite</li>
+          <li>Encrypted file sharing with expiry</li>
+          <li>Device encryption + VPN as routine</li>
+          <li>Regular access reviews</li>
+        </ul>
+      </div>
+    </div>
+    <div class="note">
+      <span class="tag">How to choose</span>
+      Most solo service businesses are well served by <strong>Good</strong>. Handling sensitive client data pushes you to <strong>Better</strong>. Regulated or high-target work is where <strong>Most private</strong> earns its cost. Move up a tier when your risk does — not before.
+    </div>
+  </section>
+
+  <section id="checklist">
+    <h2 class="sec"><span class="num">10</span>Private comms checklist</h2>
+    <ul class="checklist">
+      <li>I decided what actually needs protecting — and matched my effort to it.</li>
+      <li>SPF, DKIM, and DMARC are turned on at my domain.</li>
+      <li>Every login is a unique password in a password manager.</li>
+      <li>Two-factor is on — passkey or hardware key where possible.</li>
+      <li>I use aliases or masked email for sign-ups and forms.</li>
+      <li>If I need zero-access or E2E, I'm on a provider that offers it (Proton or Tuta).</li>
+      <li>I send sensitive info by password-protected message or encrypted link, not plain email.</li>
+      <li>Private conversations happen on an encrypted messenger, not SMS.</li>
+      <li>Sensitive files are shared with limited access and expiry, then revoked.</li>
+      <li>My devices are encrypted, locked, and kept updated.</li>
+      <li>I use a VPN or tethering on public Wi-Fi.</li>
+      <li>I review who has access to my inbox, files, and apps, and cut what I don't need.</li>
+    </ul>
+  </section>
+
+  <section id="myths">
+    <h2 class="sec"><span class="num">11</span>Three myths to drop</h2>
+    <h3>"A privacy provider means every message is secret."</h3>
+    <p>No. It means the <em>company</em> respects your privacy and, if it's zero-access, can't read your stored mail. A specific message is only end-to-end encrypted when the other side is set up for it too.</p>
+    <h3>"A VPN makes my email private."</h3>
+    <p>No. A VPN hides your internet connection from the network you're on. It does nothing about who can read the email itself. Useful, but a different job.</p>
+    <h3>"Encrypted means anonymous."</h3>
+    <p>No. Encryption protects the <em>contents</em> of your message. Your identity, the recipient, and the fact that you're communicating can still be visible. If anonymity is the goal, that's a harder, separate problem.</p>
+  </section>
+
+  <hr class="divider">
+
+  <section id="next">
+    <div class="handoff">
+      <h2>Where this leaves you</h2>
+      <p>You started with an address that looks like a real business. Now you can decide, on purpose, how private your business communication needs to be — and set it at that level without overpaying in money or effort.</p>
+      <p>If you want a second set of eyes on which tier fits your work, or help turning on SPF/DKIM/DMARC without touching anything you shouldn't, that's a short conversation.</p>
+      <p style="margin-top:14px"><a href="https://calendly.com/ej--33/ai-powered-communications">Book a call</a> · <a href="business-email-setup-guide.html">Back to the setup guide</a> · <a href="business-email-faq.html">FAQ</a></p>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Inward2Onward LLC</strong> — Built Right: Accountable Throughout</p>
+    <p>EJ Steele · <a href="tel:+16232728066">623.272.8066</a> · <a href="mailto:ai@inward2onward.com">ai@inward2onward.com</a></p>
+    <p><a href="https://www.inward2onward.com">inward2onward.com</a> · <a href="https://www.linkedin.com/in/ejaysteele">LinkedIn</a> · <a href="https://calendly.com/ej--33/ai-powered-communications">Book a call</a></p>
+    <p style="font-size:13px"><strong>More in this series:</strong> <a href="business-email-setup-guide.html">Setup guide</a> · <a href="business-email-setup-checklist.html">One-page checklist</a> · <a href="business-email-faq.html">FAQ</a></p>
+    <p style="font-size:13px; color:var(--slate-500)">Provider names, features, and prices are for reference only and change over time — confirm current details on each provider's official site. This guide is educational and not a security guarantee.</p>
+  </div>
+</footer>
+
+</body>
+</html>
